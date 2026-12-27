@@ -51,9 +51,12 @@ while game:
 
     if finish != True:
         window.fill(back)
+        racket1.update_l()
+
         racket2.update_r()
 
         racket2.reset()
+        racket1.reset()
         ball.reset()
 
     display.update()
